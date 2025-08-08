@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Page</title>
+</head>
+<body>
+    <h1>Welcome to your profile page!</h1>
+
+    <u><h2 style="color:darkblue;">Username:</h2></u>
+    <h2 id = "username"></h2>
+
+    <u><h2 style="color:darkblue;">Password:</h2></u>
+    <h2 id = "password"></h2>
+
+    <u><h2 style="color:darkblue;">Birthday:</h2></u>
+    <h2 id = "birthday"></h2>
+    
+    <a href = "index.html">CLICK HERE TO GO BACK</a>
+</body>
+
+<script>
+
+    let nameusername = localStorage.getItem("nameuser");
+    document.getElementById("username").innerHTML = nameusername;
+
+    let passwordpass = localStorage.getItem("wordpass");
+    document.getElementById("password").innerHTML = passwordpass;
+
+    let birthdaybirth = localStorage.getItem("daybirth");
+    document.getElementById("birthday").innerHTML = birthdaybirth;
+</script>
+</html>
